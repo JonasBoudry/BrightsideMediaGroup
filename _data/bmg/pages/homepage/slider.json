@@ -22,6 +22,20 @@
             "height": "380",
             "loading": "eager"
         },
+                {
+            "src": "/assets/media/images/slider/onzen-tour.avif",
+            "alt": "Productie Onzen Tour foto",
+            "width": "570",
+            "height": "380",
+            "loading": "eager"
+        },
+                {
+            "src": "/assets/media/images/slider/verstaanbaar.avif",
+            "alt": "Productie Verstaanbaar - Wannes Cappelle foto",
+            "width": "570",
+            "height": "380",
+            "loading": "eager"
+        },
         {
             "src": "/assets/media/images/slider/rauw.avif",
             "alt": "Productie Rauw foto",
