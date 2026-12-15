@@ -33,31 +33,6 @@ User-agent: Yandex
 Disallow: /
 
 # ------------------------------
-# AI / LLM Crawlers (Best-Effort Blocking)
-# ------------------------------
-
-User-agent: GPTBot
-Disallow: /
-
-User-agent: ChatGPT-User
-Disallow: /
-
-User-agent: CCBot
-Disallow: /
-
-User-agent: anthropic-ai
-Disallow: /
-
-User-agent: ClaudeBot
-Disallow: /
-
-User-agent: PerplexityBot
-Disallow: /
-
-User-agent: Google-Extended
-Disallow: /
-
-# ------------------------------
 # Notes:
 # Use meta robots or X-Robots-Tag for noindex/noai
 # ------------------------------
