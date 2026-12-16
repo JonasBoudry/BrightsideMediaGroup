@@ -79,7 +79,7 @@ pageId: base
   "@id": "https://www.brightsidemediagroup.be/#organization",
   "name": "Brightside Media Group",
   "url": "https://www.brightsidemediagroup.be/",
-  "logo": "https://www.brightsidemediagroup.be/assets/logo.png",
+  "logo": "https://www.brightsidemediagroup.be/assets/favicons/favicon-512x512.png",
   "description": "Brightside Media Group is a Belgium-based media company providing consultancy, production management, and funding solutions for audiovisual and performing arts productions.",
   "foundingLocation": {
     "@type": "Country",
@@ -100,28 +100,6 @@ pageId: base
     "Creative partnerships",
     "Content production"
   ],
-  "hasPart": [
-    {
-      "@type": "Organization",
-      "name": "Brightside Productions",
-      "description": "Production company specializing in audiovisual and performing arts projects."
-    },
-    {
-      "@type": "Organization",
-      "name": "Flanders Tax Shelter",
-      "description": "Funding platform connecting Belgian investors with audiovisual productions."
-    },
-    {
-      "@type": "Organization",
-      "name": "Media Partners",
-      "description": "Consultancy firm providing legal, financial, and strategic production expertise."
-    },
-    {
-      "@type": "Organization",
-      "name": "Famework",
-      "description": "Platform connecting content creators, brands, and agencies for partnerships and product placement."
-    }
-  ],
   "offers": [
     {
       "@type": "Service",
@@ -140,10 +118,49 @@ pageId: base
     }
   ],
   "sameAs": [
-    "https://www.linkedin.com/company/brightside-media-group"
+    "https://www.linkedin.com/company/brightside-media-group/"
+  ],
+  "email": "info@brightsidemediagroup.be",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Prins Boudewijnlaan 119",
+    "postalCode": "2610",
+    "addressLocality": "Antwerpen",
+    "addressCountry": "BE"
+  },
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "KBO",
+    "value": "1027.913.948"
+  },
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "name": "Brightside Productions",
+      "description": "Production company specializing in audiovisual and performing arts projects.",
+      "url": "https://www.brightsideproductions.be/",
+      "@id": "https://www.brightsideproductions.be/#organization"
+    },
+    {
+      "@type": "Organization",
+      "name": "Flanders Tax Shelter",
+      "description": "Funding platform connecting Belgian investors with audiovisual productions."
+    },
+    {
+      "@type": "Organization",
+      "name": "Media Partners",
+      "description": "Consultancy firm providing legal, financial, and strategic production expertise.",
+      "url": "https://www.media-partners.be/",
+      "@id": "https://www.media-partners.be/#organization"
+    },
+    {
+      "@type": "Organization",
+      "name": "Famework",
+      "description": "Platform connecting content creators, brands, and agencies for partnerships and product placement."
+    }
   ]
 }
-</script>
+  </script>
 
   {{#each cssFiles}}
   <link rel="stylesheet" href="{{path}}" type="text/css" {{#if mediaQuery}}media="{{mediaQuery}}" {{/if}}>
